@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Invoice system mark">
+  <defs>
+    <linearGradient id="bg" x1="10" y1="8" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0f7a5d"/>
+      <stop offset="1" stop-color="#1f5f8b"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="18" y1="14" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#eef7f4"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)"/>
+  <path d="M19 14h21l8 8v28H19z" fill="url(#paper)"/>
+  <path d="M40 14v9h8" fill="#d9ece6"/>
+  <path d="M25 29h17M25 36h15M25 43h10" stroke="#0f7a5d" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="47" cy="45" r="7" fill="#fff0d5" stroke="#b66b00" stroke-width="3"/>
+  <path d="M44 45l2 2 5-5" fill="none" stroke="#b66b00" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
