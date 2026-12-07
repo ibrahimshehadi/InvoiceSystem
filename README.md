@@ -14,6 +14,22 @@ A lightweight, bilingual (Arabic/English) invoice management application built w
 - Arabic and English interface with RTL support
 - Responsive dashboard and customer/settings pages
 
+## Screenshots
+
+_All screenshots use demo data._
+
+| Dashboard | Invoice log |
+|---|---|
+| ![Dashboard](docs/screenshots/dashboard.png) | ![Invoice log](docs/screenshots/invoice-log.png) |
+
+| Create an invoice | Customers |
+|---|---|
+| ![Create an invoice](docs/screenshots/create-invoice.png) | ![Customers](docs/screenshots/customers.png) |
+
+**Arabic interface (RTL)**
+
+![Arabic dashboard](docs/screenshots/dashboard-arabic.png)
+
 ## Requirements
 
 - PHP 8.0 or newer with PDO MySQL and Fileinfo
